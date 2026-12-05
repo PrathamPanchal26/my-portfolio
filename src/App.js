@@ -18,6 +18,7 @@ import ResumeModal from "./components/ResumeModal";
 import QuickContactDock from "./components/QuickContactDock";
 import MobileBottomNav from "./components/MobileBottomNav";
 import ThreeDSpaceBackground from "./components/ThreeDSpaceBackground";
+import ConsentBanner from "./components/ConsentBanner";
 import { trackPageView, initEngagementTracking } from "./utils/analytics";
 import "./App.css";
 
@@ -197,6 +198,7 @@ function AppContent() {
       <ResumeModal />
       {!isDemoRoute && <QuickContactDock />}
       {!isDemoRoute && <MobileBottomNav />}
+      <ConsentBanner />
     </div>
   );
 }

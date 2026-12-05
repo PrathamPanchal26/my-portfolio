@@ -21,6 +21,13 @@ function Footer() {
           <Link to="/contact">Contact</Link>
           <Link to="/privacy">Privacy Policy</Link>
           <Link to="/terms">Terms of Service</Link>
+          <button
+            type="button"
+            className="footer-consent-btn"
+            onClick={() => window.dispatchEvent(new CustomEvent("open-consent-banner"))}
+          >
+            Cookie Settings
+          </button>
         </div>
 
         <div className="footer-socials" aria-label="Creator and Social Channels">

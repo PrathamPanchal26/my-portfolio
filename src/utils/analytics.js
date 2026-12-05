@@ -300,3 +300,36 @@ export const initEngagementTracking = () => {
     clearInterval(timerInterval);
   };
 };
+
+// 21. Google Consent Mode v2 Update (EEA, UK, Switzerland & Global)
+export const CONSENT_STORAGE_KEY = "cookie_consent_preferences";
+
+export const updateConsentMode = (preferences) => {
+  try {
+    const consentState = {
+      ad_storage: preferences.ad_storage || "denied",
+      ad_user_data: preferences.ad_user_data || "denied",
+      ad_personalization: preferences.ad_personalization || "denied",
+      analytics_storage: preferences.analytics_storage || "denied",
+    };
+
+    if (typeof window !== "undefined") {
+      window.dataLayer = window.dataLayer || [];
+      if (typeof window.gtag === "function") {
+        window.gtag("consent", "update", consentState);
+      }
+      window.dataLayer.push({
+        event: "consent_update",
+        ...consentState,
+      });
+      try {
+        localStorage.setItem(
+          CONSENT_STORAGE_KEY,
+          JSON.stringify({ ...consentState, updatedAt: new Date().toISOString() })
+        );
+      } catch (e) {}
+    }
+  } catch (err) {
+    // Silent fail
+  }
+};

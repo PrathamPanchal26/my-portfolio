@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
       <div className="section-header-compact">
         <span className="section-tag-sm">Legal &amp; Compliance</span>
         <h1>Privacy Policy</h1>
-        <p className="legal-updated">Last Updated: October 25, 2026</p>
+        <p className="legal-updated">Last Updated: December 5, 2026</p>
       </div>
 
       <div className="legal-content-card">
@@ -38,12 +38,26 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2>3. Google Services &amp; Advertising Partners</h2>
+          <h2>3. Google Services, IP Address Processing &amp; EU User Consent Policy</h2>
           <p>
-            We partner with Google (Google Analytics, Google Tag Manager, Google Search Console, and potentially Google AdSense) to analyze traffic and display relevant content or advertisements. Google may use cookies or device identifiers to serve advertisements based on your prior visits to this or other websites.
+            We partner with Google (Google Analytics 4, Google Tag Manager, Google Search Console, and Google Ads) to analyze traffic, measure conversions, and support advertising measurement and personalization.
           </p>
           <p>
-            You may opt out of personalized Google advertising at any time by visiting{" "}
+            <strong>IP Address &amp; Signal Processing:</strong> In accordance with Google Analytics and Google Ads updates (effective 01 February 2027), IP addresses collected via the Google Analytics tag may be used for geolocation within Google Analytics (without being logged or stored by Google Analytics after geolocation processing) and, where Google Ads is linked and consent is granted, encrypted and processed with privacy-enhancing technologies for ads measurement and personalization.
+          </p>
+          <p>
+            <strong>EEA, UK &amp; Switzerland Consent (Google Consent Mode v2):</strong> We honor regional consent preferences using Google Consent Mode v2. End users in the European Economic Area (EEA), the UK, and Switzerland are prompted for legally valid consent before analytics or ad personalization cookies/signals are enabled.
+          </p>
+          <p>
+            <strong>How Google Processes End-User Data:</strong> Please review{" "}
+            <a
+              href="https://policies.google.com/technologies/partner-sites"
+              target="_blank"
+              rel="noreferrer"
+            >
+              How Google uses information from sites or apps that use our services
+            </a>{" "}
+            for full details on Google’s data and IP address processing. You may also opt out or adjust preferences at any time via{" "}
             <a
               href="https://adssettings.google.com/"
               target="_blank"
@@ -51,7 +65,7 @@ export default function PrivacyPolicy() {
             >
               Google Ads Settings
             </a>{" "}
-            or utilizing the{" "}
+            or the{" "}
             <a
               href="https://tools.google.com/dlpage/gaoptout"
               target="_blank"
@@ -59,6 +73,15 @@ export default function PrivacyPolicy() {
             >
               Google Analytics Opt-out Browser Add-on
             </a>.
+          </p>
+          <p>
+            <button
+              type="button"
+              className="btn btn-secondary"
+              onClick={() => window.dispatchEvent(new CustomEvent("open-consent-banner"))}
+            >
+              Manage Cookie &amp; Consent Preferences
+            </button>
           </p>
         </section>
 
