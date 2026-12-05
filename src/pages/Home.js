@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import ProjectEstimator from "../components/ProjectEstimator";
 import DevTerminal from "../components/DevTerminal";
 import FAQSection from "../components/FAQSection";
-import DevCreatorHub, { YOUTUBE_URL, INSTAGRAM_URL } from "../components/DevCreatorHub";
+import { YOUTUBE_URL, INSTAGRAM_URL } from "../components/DevCreatorHub";
 import ThreeDTiltCard from "../components/ThreeDTiltCard";
 import { INSIGHTS } from "../data/insightsData";
 import { soundFX } from "../utils/soundEffects";
@@ -453,9 +453,6 @@ function Home() {
           </button>
         </div>
       </section>
-
-      {/* Dev Creator Hub — YouTube & Instagram Tutorials Showcase */}
-      <DevCreatorHub />
 
       {/* Client Recommendations & Social Proof Section */}
       <section className="home-testimonials-section">
