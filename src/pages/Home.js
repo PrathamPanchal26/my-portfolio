@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import ProjectEstimator from "../components/ProjectEstimator";
 import DevTerminal from "../components/DevTerminal";
 import FAQSection from "../components/FAQSection";
-import { YOUTUBE_URL, INSTAGRAM_URL } from "../components/DevCreatorHub";
+import { YOUTUBE_URL, INSTAGRAM_URL } from "../utils/socialLinks";
 import ThreeDTiltCard from "../components/ThreeDTiltCard";
 import { INSIGHTS } from "../data/insightsData";
 import { soundFX } from "../utils/soundEffects";

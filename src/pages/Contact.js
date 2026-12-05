@@ -9,7 +9,7 @@ import {
   trackContactCardDownload,
   trackTemplateSelect,
 } from "../utils/analytics";
-import { YOUTUBE_URL, INSTAGRAM_URL } from "../components/DevCreatorHub";
+import { YOUTUBE_URL, INSTAGRAM_URL } from "../utils/socialLinks";
 import { soundFX } from "../utils/soundEffects";
 import { downloadVCard } from "../utils/vcard";
 

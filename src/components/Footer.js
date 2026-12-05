@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { YOUTUBE_URL, INSTAGRAM_URL } from "./DevCreatorHub";
+import { YOUTUBE_URL, INSTAGRAM_URL } from "../utils/socialLinks";
 import { trackOutboundClick } from "../utils/analytics";
 
 function Footer() {

@@ -8,7 +8,7 @@ import {
   trackWhatsAppClick,
   trackResumeView,
 } from "../utils/analytics";
-import { YOUTUBE_URL, INSTAGRAM_URL } from "./DevCreatorHub";
+import { YOUTUBE_URL, INSTAGRAM_URL } from "../utils/socialLinks";
 
 const SEARCH_DATABASE = [
   // --- Pages ---
