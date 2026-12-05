@@ -372,24 +372,26 @@ body::before {
 
 .social-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
 }
 
 .social-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
+  padding: 8px 16px;
+  border-radius: 999px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   color: var(--text-muted);
   text-decoration: none;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
   flex-shrink: 0;
+  transition: all 0.2s ease;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
@@ -7328,10 +7330,12 @@ body::before {
 }
 
 .bento-card-cta {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   justify-content: center;
-  padding: 12px 18px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 18px;
   background: var(--accent);
   color: #ffffff !important;
   font-weight: 700;
@@ -8408,10 +8412,18 @@ body::before {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 16px;
-  min-height: 520px;
+  gap: 18px;
   position: relative;
   overflow: visible !important;
+}
+
+.three-d-hero-glass-card .three-d-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  height: 100%;
 }
 
 .three-d-hero-container {
