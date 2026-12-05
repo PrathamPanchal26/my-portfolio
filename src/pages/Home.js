@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import ProjectEstimator from "../components/ProjectEstimator";
+import DevTerminal from "../components/DevTerminal";
 import FAQSection from "../components/FAQSection";
 import DevCreatorHub, { YOUTUBE_URL, INSTAGRAM_URL } from "../components/DevCreatorHub";
 import ThreeDTiltCard from "../components/ThreeDTiltCard";
@@ -489,6 +490,9 @@ function Home() {
 
       {/* Interactive Project Cost & Timeline Calculator */}
       <ProjectEstimator />
+
+      {/* Interactive Developer Terminal Playground */}
+      <DevTerminal />
 
       {/* Interactive FAQ Knowledge Section */}
       <FAQSection />
