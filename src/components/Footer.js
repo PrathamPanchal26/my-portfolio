@@ -71,22 +71,6 @@ function Footer() {
           >
             <span>📸</span> Instagram (@devbypratham)
           </a>
-          <a
-            href="https://linkedin.com/in/pratham"
-            target="_blank"
-            rel="noreferrer"
-            className="footer-social-pill footer-li"
-            title="LinkedIn"
-            onClick={() =>
-              trackOutboundClick(
-                "LinkedIn",
-                "https://linkedin.com/in/pratham",
-                "footer"
-              )
-            }
-          >
-            <span>💼</span> LinkedIn
-          </a>
         </div>
 
         <p className="footer-copy">

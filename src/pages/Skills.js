@@ -18,7 +18,7 @@ const SKILLS_DATA = [
     category: "Frontend & React Ecosystem",
     proficiency: 95,
     level: "Expert Specialist",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Single-page apps, custom hooks, concurrent rendering, state machines, and component architecture.",
     usedIn: [
       { name: "TaskMaster Pro", url: "/demos/taskmaster-pro" },
@@ -32,7 +32,7 @@ const SKILLS_DATA = [
     category: "Frontend & React Ecosystem",
     proficiency: 94,
     level: "Advanced",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Modern asynchronous JS, Promises, Closures, DOM optimization, Web Storage, and audio nodes.",
     usedIn: [
       { name: "Spotify Bollywood", url: "/demos/spotify-bollywood" },
@@ -45,7 +45,7 @@ const SKILLS_DATA = [
     category: "Frontend & React Ecosystem",
     proficiency: 98,
     level: "Master",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Accessible landmark tags, Schema.org microdata, OpenGraph tags, and crawler optimization.",
     usedIn: [
       { name: "Kanha Construction", url: "/demos/kanha-portfolio" },
@@ -58,7 +58,7 @@ const SKILLS_DATA = [
     category: "Frontend & React Ecosystem",
     proficiency: 95,
     level: "Expert",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "CSS Variables, Flexbox, Grid, fluid typography clamps, keyframe animations, and glassmorphism.",
     usedIn: [
       { name: "TaskMaster Pro", url: "/demos/taskmaster-pro" },
@@ -71,7 +71,7 @@ const SKILLS_DATA = [
     category: "Frontend & React Ecosystem",
     proficiency: 90,
     level: "Advanced",
-    experience: "2+ Years",
+    experience: "1+ Years",
     summary: "Utility-first rapid prototyping, responsive breakpoints, dark mode variants, and custom plugin extensions.",
     usedIn: [
       { name: "TaskMaster Pro", url: "/demos/taskmaster-pro" },
@@ -83,7 +83,7 @@ const SKILLS_DATA = [
     category: "Frontend & React Ecosystem",
     proficiency: 92,
     level: "Advanced",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Grid layouts, interactive modal dialogues, dropdowns, and turnkey admin dashboard interfaces.",
     usedIn: [
       { name: "Kanha Admin Portal", url: "/demos/kanha-admin" },
@@ -95,7 +95,7 @@ const SKILLS_DATA = [
     category: "Frontend & React Ecosystem",
     proficiency: 93,
     level: "Advanced",
-    experience: "2+ Years",
+    experience: "1+ Years",
     summary: "Reusable state hooks (useLocalStorage, useDebounce, useMediaQuery, useAudioSynth).",
     usedIn: [
       { name: "Spotify Bollywood", url: "/demos/spotify-bollywood" },
@@ -110,7 +110,7 @@ const SKILLS_DATA = [
     category: "Web APIs & Architecture",
     proficiency: 90,
     level: "Specialist",
-    experience: "2+ Years",
+    experience: "1+ Years",
     summary: "Real-time harmonic synthesizer, OscillatorNode, GainNode envelope, and synchronized audio playback.",
     usedIn: [
       { name: "Spotify Bollywood", url: "/demos/spotify-bollywood" },
@@ -122,7 +122,7 @@ const SKILLS_DATA = [
     category: "Web APIs & Architecture",
     proficiency: 92,
     level: "Advanced",
-    experience: "2+ Years",
+    experience: "1+ Years",
     summary: "JSON data consumption, async/await pipelines, error handling boundaries, and caching layers.",
     usedIn: [
       { name: "Weather Dashboard", url: "/demos/weather-dashboard" },
@@ -135,7 +135,7 @@ const SKILLS_DATA = [
     category: "Web APIs & Architecture",
     proficiency: 96,
     level: "Expert",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Client-side relational persistence, schema serialization, JSON backups, and multi-tab sync.",
     usedIn: [
       { name: "TaskMaster Pro", url: "/demos/taskmaster-pro" },
@@ -148,7 +148,7 @@ const SKILLS_DATA = [
     category: "Web APIs & Architecture",
     proficiency: 94,
     level: "Specialist",
-    experience: "2+ Years",
+    experience: "1+ Years",
     summary: "FCP/LCP/CLS tuning, preloading, asset compression, tree-shaking, and Lighthouse 95+ score delivery.",
     usedIn: [
       { name: "Official Portfolio", url: "/" },
@@ -161,7 +161,7 @@ const SKILLS_DATA = [
     category: "Web APIs & Architecture",
     proficiency: 98,
     level: "Master",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Mobile-first layouts tested across Safari iOS, Android Chrome, tablet foldables, and ultra-wide screens.",
     usedIn: [
       { name: "Kanha Construction", url: "/demos/kanha-portfolio" },
@@ -176,7 +176,7 @@ const SKILLS_DATA = [
     category: "Developer Tools & Cloud",
     proficiency: 92,
     level: "Advanced",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Branching strategies, atomic commits, pull request workflows, and repository management.",
     usedIn: [
       { name: "GitHub Repository", url: "https://github.com/PrathamPanchal26" },
@@ -188,7 +188,7 @@ const SKILLS_DATA = [
     category: "Developer Tools & Cloud",
     proficiency: 94,
     level: "Advanced",
-    experience: "2+ Years",
+    experience: "1+ Years",
     summary: "Continuous deployment (CI/CD), rewrite rules, cache control headers, and zero-downtime rollouts.",
     usedIn: [
       { name: "Production Deployment", url: "/" },
@@ -200,7 +200,7 @@ const SKILLS_DATA = [
     category: "Developer Tools & Cloud",
     proficiency: 90,
     level: "Advanced",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Performance profiling, memory leak tracking, network waterfall inspection, and CSS grid inspectors.",
     usedIn: [
       { name: "Portfolio & Demos", url: "/projects" },
@@ -225,7 +225,7 @@ const SKILLS_DATA = [
     category: "Developer Tools & Cloud",
     proficiency: 88,
     level: "Proficient",
-    experience: "2+ Years",
+    experience: "1+ Years",
     summary: "Custom themes, plugins, content workflows, and headless REST endpoints for corporate clients.",
     usedIn: [
       { name: "Client CMS Work", url: "/contact" },
@@ -239,7 +239,7 @@ const SKILLS_DATA = [
     category: "UI/UX & Creative Design",
     proficiency: 94,
     level: "Expert",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "Design systems, typography scale, micro-interactions, accessibility (WCAG), and visual hierarchy.",
     usedIn: [
       { name: "Kanha Construction", url: "/demos/kanha-portfolio" },
@@ -252,7 +252,7 @@ const SKILLS_DATA = [
     category: "UI/UX & Creative Design",
     proficiency: 88,
     level: "Advanced",
-    experience: "2+ Years",
+    experience: "1+ Years",
     summary: "Wireframes, high-fidelity prototypes, component design variants, and client presentations.",
     usedIn: [
       { name: "Kanha Construction", url: "/demos/kanha-portfolio" },
@@ -264,7 +264,7 @@ const SKILLS_DATA = [
     category: "UI/UX & Creative Design",
     proficiency: 96,
     level: "Master",
-    experience: "3+ Years",
+    experience: "1+ Years",
     summary: "JSON-LD structured data, Google Knowledge Graph, FAQPage rich results, sitemaps, and local Ahmedabad SEO.",
     usedIn: [
       { name: "Official Portfolio", url: "/" },

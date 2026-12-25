@@ -4,10 +4,12 @@
 > Based in Nikol, Ahmedabad, Gujarat, India.
 
 ## Professional Summary
-Pratham Panchal is a Frontend Developer, React Specialist, and Web Designer based in Ahmedabad, Gujarat, India. He specializes in React.js (18 & 19), modern JavaScript (ES6+), sub-second web performance, 3D interactive UI/UX design, and commercial client web applications.
+Pratham Panchal is a Frontend Developer, React Specialist, and Web Designer based in Ahmedabad, Gujarat, India. He currently works as a Frontend Developer at Spalon Pro (contributing to a live SaaS platform) while pursuing his Bachelor's Degree at Gandhinagar University (Expected 2028) after completing his Diploma in Computer Engineering. He specializes in React.js (18 & 19), Tailwind CSS, modern JavaScript (ES6+), sub-second web performance, 3D interactive UI/UX design, and commercial client web applications.
 
 - **Name:** Pratham Panchal
 - **Brand / Monikers:** Pratham.dev, devbypratham, Pratham Coding World
+- **Current Role:** Frontend Developer at Spalon Pro (Live SaaS Platform)
+- **Education:** Bachelor's Degree (Pursuing, Gandhinagar University, Expected 2028) · Diploma in Computer Engineering (Completed)
 - **Location:** Nikol, Ahmedabad, Gujarat, India (PIN: 382350)
 - **Email:** prathampanchal1515@gmail.com
 - **Phone / WhatsApp:** +91 9638561264

@@ -11,6 +11,8 @@ import {
   trackResumeView,
   trackWhatsAppClick,
   trackDemoLaunch,
+  trackOutboundClick,
+  trackEmailClick,
 } from "../utils/analytics";
 
 const SERVICES = [
@@ -180,7 +182,10 @@ function Home() {
               rel="noreferrer"
               className="social-link social-link-gh"
               title="GitHub Profile"
-              onClick={() => soundFX.playClick()}
+              onClick={() => {
+                soundFX.playClick();
+                trackOutboundClick("GitHub", "https://github.com/PrathamPanchal26", "hero");
+              }}
             >
               GitHub
             </a>
@@ -190,7 +195,10 @@ function Home() {
               rel="noreferrer"
               className="social-link social-link-yt"
               title="YouTube Channel: @prathamcodingworld"
-              onClick={() => soundFX.playClick()}
+              onClick={() => {
+                soundFX.playClick();
+                trackOutboundClick("YouTube", YOUTUBE_URL, "hero");
+              }}
             >
               YouTube
             </a>
@@ -200,25 +208,21 @@ function Home() {
               rel="noreferrer"
               className="social-link social-link-ig"
               title="Instagram: @devbypratham"
-              onClick={() => soundFX.playClick()}
+              onClick={() => {
+                soundFX.playClick();
+                trackOutboundClick("Instagram", INSTAGRAM_URL, "hero");
+              }}
             >
               Instagram
-            </a>
-            <a
-              href="https://linkedin.com/in/pratham"
-              target="_blank"
-              rel="noreferrer"
-              className="social-link"
-              title="LinkedIn"
-              onClick={() => soundFX.playClick()}
-            >
-              LinkedIn
             </a>
             <a
               href="mailto:prathampanchal1515@gmail.com"
               className="social-link"
               title="Email"
-              onClick={() => soundFX.playClick()}
+              onClick={() => {
+                soundFX.playClick();
+                trackEmailClick("hero");
+              }}
             >
               Email
             </a>

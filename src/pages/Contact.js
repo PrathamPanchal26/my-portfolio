@@ -13,7 +13,6 @@ import { YOUTUBE_URL, INSTAGRAM_URL } from "../utils/socialLinks";
 import { soundFX } from "../utils/soundEffects";
 import { downloadVCard } from "../utils/vcard";
 
-const API_URL = "/api/contact";
 const INBOX_EMAIL = "prathampanchal1515@gmail.com";
 const PHONE_NUMBER = "+919638561264";
 const WHATSAPP_URL = "https://wa.me/919638561264?text=Hi%20Pratham,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!";
@@ -86,12 +85,6 @@ function Contact() {
 
       const mailData = await mailResponse.json().catch(() => ({}));
       const mailOk = mailResponse.ok && String(mailData.success) !== "false";
-
-      fetch(API_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      }).catch(() => {});
 
       if (mailOk) {
         setSubmitted(true);
@@ -268,37 +261,6 @@ function Contact() {
             </a>
           </div>
 
-          {/* Tech Creator & Social Channels Card */}
-          <div className="creator-connect-card">
-            <div className="creator-connect-badge">
-              <span>🎥</span> Creator &amp; Educator
-            </div>
-            <h4>Follow Tutorials &amp; Daily Dev Tips</h4>
-            <p>
-              I share practical frontend guides, React architectures, and project builds on YouTube &amp; Instagram.
-            </p>
-            <div className="creator-connect-buttons">
-              <a
-                href={YOUTUBE_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="btn-creator-sub yt"
-                title="Watch Pratham Coding World on YouTube"
-              >
-                <span>▶</span> YouTube (@prathamcodingworld)
-              </a>
-              <a
-                href={INSTAGRAM_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="btn-creator-sub ig"
-                title="Follow @devbypratham on Instagram"
-              >
-                <span>📸</span> Instagram (@devbypratham)
-              </a>
-            </div>
-          </div>
-
           <div className="contact-socials">
             <a
               href="https://github.com/PrathamPanchal26"
@@ -326,24 +288,6 @@ function Contact() {
               title="Instagram: @devbypratham"
             >
               IG
-            </a>
-            <a
-              href="https://linkedin.com/in/pratham"
-              target="_blank"
-              rel="noreferrer"
-              className="social-link"
-              title="LinkedIn Profile"
-            >
-              in
-            </a>
-            <a
-              href="https://twitter.com/pratham"
-              target="_blank"
-              rel="noreferrer"
-              className="social-link"
-              title="Twitter / X"
-            >
-              X
             </a>
           </div>
         </div>
